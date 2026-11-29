@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    This device ships a legacy 4.9 kernel. The AOSP framework compatibility
+    matrices only carry <kernel> requirements for 4.14 and newer, so without
+    this entry checkvintf fails with "No kernel entry found for kernel version
+    4.9 at kernel FCM version 5" (5 comes from target-level="5" in
+    device/razer/aura/manifest.xml).
+-->
+<compatibility-matrix version="9.0" type="framework">
+    <kernel version="4.9.0" level="5"/>
+</compatibility-matrix>

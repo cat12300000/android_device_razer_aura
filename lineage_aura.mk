@@ -20,4 +20,8 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="aura-user 9 P-SMR7-RC003-RZR-210107 3225 release-keys" \
     BuildFingerprint=razer/cheryl2/aura:9/P-SMR7-RC003-RZR-210107/3225:user/release-keys
 
+# bpfloader reads this to accept 5.4-level BPF programs on our 4.9 kernel.
+PRODUCT_SYSTEM_PROPERTIES += \
+    ro.bpf.kver_override=5.4.46
+
 PRODUCT_GMS_CLIENTID_BASE := android-razer
